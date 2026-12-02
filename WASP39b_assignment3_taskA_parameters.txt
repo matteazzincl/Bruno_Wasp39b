@@ -1,0 +1,21 @@
+Parameter         
+------------------------------
+planet_mass        0.281           
+planet_radius      1.279           
+planet_distance    1               
+planet_sma         1               
+distance           1               
+atm_min_pressure   1               
+atm_max_pressure   1e+06           
+T_irr              1166            
+kappa_irr          0.01            
+kappa_v1           0.005           
+kappa_v2           0.005           
+alpha              0.5             
+T_int_guillot      100             
+H2O                0.00012         
+CH4                0.0012          
+CO2                0.01            
+CO                 1.2e-07         
+N2                 3.007e-09       
+He_H2              0.172           
