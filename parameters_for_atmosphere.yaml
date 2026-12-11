@@ -1,0 +1,41 @@
+atmosphere:
+
+  # Opacity data paths
+  opacity_path: "/ca26/ext_volume/xsecs"
+  cia_path: "/ca26/ext_volume/cia/hitran"
+
+  # Planetary parameters
+  planet_radius: 1.279
+  planet_mass: 0.281
+
+  # Stellar parameters
+  stellar_temperature: 5485.0
+  stellar_radius: 0.939
+
+  # Atmospheric parameters
+  T_irr: 1166.0
+  he_h2_ratio: 0.172
+  atm_min_pressure: 1.0
+  atm_max_pressure: 1.0e+6
+  nlayers: 30
+
+  # Molecular abundances
+  abundances:
+    H2O: 1.2e-4
+    CH4: 1.2e-3
+    CO2: 1.0e-2
+    CO: 1.2e-7
+    N2: 3.00739e-9
+
+  # Collision-induced absorption
+  cia_pairs:
+    - H2-H2
+    - H2-He
+
+  # Wavelength grid
+  log_wavelength_min: -0.4
+  log_wavelength_max: 1.1
+  n_wavelengths: 1000
+
+  # Output filename
+  output_file: "Spectrum.dat"
