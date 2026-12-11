@@ -145,3 +145,4 @@ class ForwardModel:
         """Run the complete workflow: compute and save the spectrum."""
         self.compute_spectrum()
         self.save_spectrum()
+        #self.plot_spectrum() #uncomment to save the plot of the spectrum
